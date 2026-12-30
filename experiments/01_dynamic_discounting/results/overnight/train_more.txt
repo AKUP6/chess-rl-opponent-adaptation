@@ -1,0 +1,59 @@
+[12:55:00] ppo 0.00h games 143867 mate rate 1.00 plies 42 entropy 1.11 value loss 0.033 drift 0.336
+[12:57:39] ppo 0.05h games 145818 mate rate 0.84 plies 96 entropy 1.02 value loss 0.042 drift 0.327
+[13:00:16] ppo 0.09h games 147810 mate rate 0.83 plies 96 entropy 1.04 value loss 0.049 drift 0.330
+[13:02:53] ppo 0.13h games 149780 mate rate 0.83 plies 96 entropy 1.02 value loss 0.043 drift 0.350
+[13:05:31] ppo 0.18h games 151715 mate rate 0.83 plies 97 entropy 1.02 value loss 0.037 drift 0.360
+[13:08:09] ppo 0.22h games 153655 mate rate 0.83 plies 97 entropy 1.08 value loss 0.043 drift 0.357
+[13:10:46] ppo 0.27h games 155612 mate rate 0.83 plies 97 entropy 1.05 value loss 0.047 drift 0.367
+[13:13:23] ppo 0.31h games 157576 mate rate 0.83 plies 97 entropy 1.02 value loss 0.043 drift 0.335
+[13:16:01] ppo 0.35h games 159491 mate rate 0.83 plies 98 entropy 1.01 value loss 0.045 drift 0.361
+[13:18:38] ppo 0.40h games 161468 mate rate 0.83 plies 98 entropy 1.01 value loss 0.043 drift 0.353
+[13:20:05] extra training block 1/5 done, cooling down
+[13:25:13] ppo 0.00h games 162467 mate rate 0.93 plies 39 entropy 1.14 value loss 0.034 drift 0.344
+[13:27:51] ppo 0.05h games 164411 mate rate 0.83 plies 96 entropy 1.01 value loss 0.056 drift 0.354
+[13:30:30] ppo 0.09h games 166331 mate rate 0.83 plies 98 entropy 1.02 value loss 0.047 drift 0.379
+[13:33:09] ppo 0.13h games 168303 mate rate 0.83 plies 98 entropy 1.01 value loss 0.044 drift 0.354
+[13:35:48] ppo 0.18h games 170297 mate rate 0.83 plies 97 entropy 0.99 value loss 0.050 drift 0.345
+[13:38:27] ppo 0.22h games 172263 mate rate 0.83 plies 97 entropy 1.00 value loss 0.041 drift 0.351
+[13:41:06] ppo 0.27h games 174323 mate rate 0.84 plies 97 entropy 1.03 value loss 0.052 drift 0.347
+[13:43:44] ppo 0.31h games 176294 mate rate 0.83 plies 97 entropy 1.00 value loss 0.049 drift 0.332
+[13:46:23] ppo 0.36h games 178263 mate rate 0.83 plies 97 entropy 1.02 value loss 0.046 drift 0.328
+[13:49:03] ppo 0.40h games 180256 mate rate 0.83 plies 97 entropy 1.00 value loss 0.045 drift 0.368
+[13:50:14] extra training block 2/5 done, cooling down
+[13:55:22] ppo 0.00h games 181088 mate rate 1.00 plies 41 entropy 1.13 value loss 0.039 drift 0.347
+[13:58:00] ppo 0.05h games 183062 mate rate 0.85 plies 93 entropy 0.99 value loss 0.043 drift 0.360
+[14:00:39] ppo 0.09h games 185019 mate rate 0.83 plies 96 entropy 1.05 value loss 0.050 drift 0.327
+[14:03:19] ppo 0.13h games 186941 mate rate 0.83 plies 97 entropy 1.01 value loss 0.036 drift 0.337
+[14:05:57] ppo 0.18h games 188870 mate rate 0.82 plies 98 entropy 1.04 value loss 0.050 drift 0.365
+[14:08:37] ppo 0.22h games 190805 mate rate 0.83 plies 98 entropy 1.03 value loss 0.039 drift 0.358
+[14:11:17] ppo 0.27h games 192739 mate rate 0.83 plies 98 entropy 1.04 value loss 0.042 drift 0.354
+[14:13:56] ppo 0.31h games 194704 mate rate 0.83 plies 98 entropy 0.98 value loss 0.045 drift 0.375
+[14:16:35] ppo 0.36h games 196670 mate rate 0.83 plies 98 entropy 1.03 value loss 0.038 drift 0.353
+[14:19:15] ppo 0.40h games 198656 mate rate 0.83 plies 98 entropy 1.03 value loss 0.041 drift 0.362
+[14:20:26] extra training block 3/5 done, cooling down
+[14:25:34] ppo 0.00h games 199516 mate rate 0.93 plies 43 entropy 1.14 value loss 0.038 drift 0.353
+[14:28:11] ppo 0.05h games 201486 mate rate 0.84 plies 94 entropy 1.04 value loss 0.045 drift 0.351
+[14:30:49] ppo 0.09h games 203451 mate rate 0.83 plies 96 entropy 1.02 value loss 0.048 drift 0.367
+[14:33:26] ppo 0.13h games 205380 mate rate 0.83 plies 97 entropy 1.01 value loss 0.045 drift 0.361
+[14:36:04] ppo 0.18h games 207329 mate rate 0.83 plies 97 entropy 1.03 value loss 0.046 drift 0.344
+[14:38:41] ppo 0.22h games 209271 mate rate 0.83 plies 98 entropy 1.04 value loss 0.047 drift 0.363
+[14:41:19] ppo 0.26h games 211206 mate rate 0.83 plies 98 entropy 1.04 value loss 0.042 drift 0.383
+[14:43:56] ppo 0.31h games 213208 mate rate 0.83 plies 98 entropy 1.05 value loss 0.051 drift 0.369
+[14:46:34] ppo 0.35h games 215113 mate rate 0.83 plies 98 entropy 0.99 value loss 0.042 drift 0.379
+[14:49:11] ppo 0.40h games 217030 mate rate 0.83 plies 98 entropy 1.02 value loss 0.044 drift 0.358
+[14:50:38] extra training block 4/5 done, cooling down
+[14:55:46] ppo 0.00h games 218033 mate rate 1.00 plies 41 entropy 1.09 value loss 0.037 drift 0.334
+[14:58:25] ppo 0.05h games 219998 mate rate 0.83 plies 95 entropy 1.00 value loss 0.048 drift 0.340
+[15:01:03] ppo 0.09h games 221940 mate rate 0.84 plies 97 entropy 1.04 value loss 0.038 drift 0.369
+[15:03:42] ppo 0.13h games 223899 mate rate 0.83 plies 97 entropy 1.03 value loss 0.052 drift 0.356
+[15:06:21] ppo 0.18h games 225813 mate rate 0.83 plies 98 entropy 1.02 value loss 0.048 drift 0.387
+[15:09:00] ppo 0.22h games 227758 mate rate 0.83 plies 98 entropy 1.03 value loss 0.040 drift 0.372
+[15:11:39] ppo 0.27h games 229689 mate rate 0.83 plies 98 entropy 1.00 value loss 0.042 drift 0.354
+[15:14:18] ppo 0.31h games 231639 mate rate 0.83 plies 98 entropy 1.06 value loss 0.042 drift 0.354
+[15:16:58] ppo 0.36h games 233564 mate rate 0.83 plies 98 entropy 1.04 value loss 0.044 drift 0.356
+[15:19:37] ppo 0.40h games 235500 mate rate 0.83 plies 98 entropy 1.00 value loss 0.048 drift 0.339
+[15:20:48] extra training block 5/5 done, cooling down
+[15:37:50] after extra PPO: scored 0.96 against Stockfish 1320 -> about 1884
+[15:37:50] after extra PPO: scored 0.44 against Stockfish 1600 -> about 1556
+[15:37:50] after extra PPO: scored 0.20 against Stockfish 1900 -> about 1659
+[15:37:50] EXTRA TRAINING FINISHED

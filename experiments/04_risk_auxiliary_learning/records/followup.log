@@ -1,0 +1,11 @@
+E_both_full_0_2.0: val 0.6597 at step 2000, 47s
+E_both_full_1_2.0: val 0.6604 at step 2000, 46s
+E_both_full_2_2.0: val 0.6620 at step 1900, 47s
+E_both_full_3_2.0: val 0.6584 at step 2000, 47s
+E_both_full_4_2.0: val 0.6617 at step 1900, 47s
+{
+ "gain": 0.0011050847307685012,
+ "low": -8.418780049948792e-05,
+ "high": 0.0023066747023974695,
+ "seeds_in_favour": 4
+}

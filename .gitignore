@@ -1,0 +1,33 @@
+# environments and caches
+.venv*/
+__pycache__/
+*.py[cod]
+
+# system and editor files
+.DS_Store
+.claude/
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# datasets and third-party model weights (see README, "Data and models")
+/data/*
+!/data/rating_model.json
+!/data/rating_model_maia.json
+!/data/elo_regression.json
+/experiments/04_risk_auxiliary_learning/data/
+*.pgn
+*.zst
+
+# model checkpoints: only the two small ones the web app needs are kept
+/checkpoints/*
+!/checkpoints/champion.pt
+!/checkpoints/pretrained.pt
+
+# games played in the app, and output of new runs
+/games/
+/outputs/
+*.tmp

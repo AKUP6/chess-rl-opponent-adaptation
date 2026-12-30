@@ -1,0 +1,89 @@
+Downloading or validating the model for rapid games.
+Model for rapid games loaded to mps.
+  500 positions, 58s
+  1000 positions, 94s
+  1500 positions, 131s
+  2000 positions, 168s
+  2500 positions, 204s
+  3000 positions, 241s
+CALIBRATION DONE {
+ "positions": 3000,
+ "blunder_rate": 0.13933333333333334,
+ "mean_predicted": 0.18719073178778084,
+ "by_rating": {
+  "0-1300": {
+   "n": 229,
+   "predicted": 0.2399858671233715,
+   "observed": 0.1222707423580786
+  },
+  "1300-1500": {
+   "n": 788,
+   "predicted": 0.20457018241935862,
+   "observed": 0.13451776649746192
+  },
+  "1500-1700": {
+   "n": 1198,
+   "predicted": 0.1816898285875152,
+   "observed": 0.14273789649415694
+  },
+  "1700-1900": {
+   "n": 642,
+   "predicted": 0.1691526255798875,
+   "observed": 0.14330218068535824
+  },
+  "1900-3000": {
+   "n": 143,
+   "predicted": 0.13394215227625839,
+   "observed": 0.14685314685314685
+  }
+ },
+ "reliability": [
+  {
+   "n": 1409,
+   "predicted": 0.0005902762447894234,
+   "observed": 0.0120652945351313
+  },
+  {
+   "n": 204,
+   "predicted": 0.033835328653831494,
+   "observed": 0.13725490196078433
+  },
+  {
+   "n": 194,
+   "predicted": 0.07371999784242939,
+   "observed": 0.15463917525773196
+  },
+  {
+   "n": 285,
+   "predicted": 0.14410636789291634,
+   "observed": 0.22807017543859648
+  },
+  {
+   "n": 269,
+   "predicted": 0.2666095674751037,
+   "observed": 0.3159851301115242
+  },
+  {
+   "n": 262,
+   "predicted": 0.4627255030521101,
+   "observed": 0.3435114503816794
+  },
+  {
+   "n": 377,
+   "predicted": 0.8103820668638844,
+   "observed": 0.27320954907161804
+  }
+ ],
+ "rating_ply_value": {
+  "auc": 0.7578395146375904,
+  "log_loss": 0.3490254305656334
+ },
+ "plus_vulnerability": {
+  "auc": 0.858747901370919,
+  "log_loss": 0.28707546487305086
+ },
+ "human_outcomes": {
+  "draw_rate": 0.038,
+  "r2_variance_from_expectation": 0.9921977271931918
+ }
+}

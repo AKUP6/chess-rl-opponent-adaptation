@@ -1,0 +1,4 @@
+fixed_low: 0.384 [0.313, 0.462] W/D/L 56/11/93, avg win plies 80.55357142857143
+fixed_high: 0.381 [0.310, 0.458] W/D/L 58/6/96, avg win plies 85.36206896551724
+dynamic: 0.444 [0.369, 0.521] W/D/L 64/14/82, avg win plies 74.78125
+oracle: 0.412 [0.339, 0.490] W/D/L 58/16/86, avg win plies 78.96551724137932

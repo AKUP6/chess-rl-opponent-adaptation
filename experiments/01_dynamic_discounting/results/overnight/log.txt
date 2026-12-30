@@ -1,0 +1,204 @@
+[21:33:17] stage pretrain: starting
+[21:33:34]   read 5000 games, 395429 positions
+[21:33:50]   read 10000 games, 790538 positions
+[21:34:08]   read 15000 games, 1187445 positions
+[21:34:24]   read 20000 games, 1588133 positions
+[21:34:41]   read 25000 games, 1983444 positions
+[21:34:58]   read 30000 games, 2377927 positions
+[21:35:03] 2500000 positions from 31533 games
+[21:35:04]   epoch 1 step 0 loss 9.630
+[21:35:48]   epoch 1 step 500 loss 3.670
+[21:36:32]   epoch 1 step 1000 loss 3.283
+[21:37:16]   epoch 1 step 1500 loss 2.941
+[21:38:00]   epoch 1 step 2000 loss 2.896
+[21:38:35] epoch 1/5: picks the human move 35.6% of the time
+[21:38:35]   epoch 2 step 0 loss 2.700
+[21:39:20]   epoch 2 step 500 loss 2.712
+[21:40:04]   epoch 2 step 1000 loss 2.562
+[21:40:47]   epoch 2 step 1500 loss 2.481
+[21:41:31]   epoch 2 step 2000 loss 2.471
+[21:42:07] epoch 2/5: picks the human move 42.2% of the time
+[21:42:07]   epoch 3 step 0 loss 2.309
+[21:42:51]   epoch 3 step 500 loss 2.279
+[21:43:36]   epoch 3 step 1000 loss 2.271
+[21:44:20]   epoch 3 step 1500 loss 2.320
+[21:45:04]   epoch 3 step 2000 loss 2.248
+[21:45:39] epoch 3/5: picks the human move 45.0% of the time
+[21:45:40]   epoch 4 step 0 loss 2.108
+[21:46:24]   epoch 4 step 500 loss 2.141
+[21:47:08]   epoch 4 step 1000 loss 2.137
+[21:47:52]   epoch 4 step 1500 loss 2.124
+[21:48:36]   epoch 4 step 2000 loss 2.120
+[21:49:12] epoch 4/5: picks the human move 46.9% of the time
+[21:49:12]   epoch 5 step 0 loss 1.998
+[21:49:56]   epoch 5 step 500 loss 2.018
+[21:50:40]   epoch 5 step 1000 loss 1.978
+[21:51:25]   epoch 5 step 1500 loss 2.046
+[21:52:09]   epoch 5 step 2000 loss 2.070
+[21:52:45] epoch 5/5: picks the human move 47.5% of the time
+[21:52:45] stage pretrain: finished
+[21:52:45] stage measure_pretrained: starting
+[21:54:12] stage pretrain: already done
+[21:54:12] stage measure_pretrained: starting
+[22:00:01] before PPO: scored 0.82 against Stockfish 1320 -> about 1589
+[22:00:01] before PPO: scored 0.26 against Stockfish 1600 -> about 1421
+[22:00:01] before PPO: scored 0.07 against Stockfish 1900 -> about 1464
+[22:00:01] stage measure_pretrained: finished
+[22:00:01] stage ppo: starting
+[22:00:10] ppo 0.00h games 33 mate rate 1.00 plies 42 entropy 1.52 value loss 0.069 drift 0.007
+[22:02:18] ppo 0.04h games 1949 mate rate 0.80 plies 98 entropy 1.14 value loss 0.050 drift 0.109
+[22:04:27] ppo 0.07h games 3877 mate rate 0.79 plies 98 entropy 1.14 value loss 0.034 drift 0.161
+[22:06:38] ppo 0.11h games 5773 mate rate 0.79 plies 99 entropy 1.05 value loss 0.043 drift 0.197
+[22:08:47] ppo 0.15h games 7732 mate rate 0.80 plies 99 entropy 1.07 value loss 0.044 drift 0.197
+[22:10:58] ppo 0.18h games 9664 mate rate 0.80 plies 99 entropy 1.05 value loss 0.046 drift 0.219
+[22:13:04] ppo 0.22h games 11625 mate rate 0.80 plies 99 entropy 1.03 value loss 0.049 drift 0.252
+[22:15:10] ppo 0.25h games 13560 mate rate 0.80 plies 99 entropy 1.04 value loss 0.044 drift 0.232
+[22:17:17] ppo 0.29h games 15494 mate rate 0.80 plies 99 entropy 1.02 value loss 0.044 drift 0.245
+[22:19:23] ppo 0.32h games 17404 mate rate 0.80 plies 99 entropy 1.05 value loss 0.044 drift 0.254
+[22:21:29] ppo 0.36h games 19376 mate rate 0.80 plies 99 entropy 1.03 value loss 0.044 drift 0.272
+[22:23:35] ppo 0.39h games 21330 mate rate 0.80 plies 99 entropy 1.01 value loss 0.045 drift 0.268
+[22:25:41] ppo 0.43h games 23283 mate rate 0.80 plies 99 entropy 1.01 value loss 0.057 drift 0.283
+[22:27:48] ppo 0.46h games 25220 mate rate 0.80 plies 99 entropy 1.01 value loss 0.051 drift 0.278
+[22:29:54] ppo 0.50h games 27148 mate rate 0.80 plies 99 entropy 1.07 value loss 0.039 drift 0.279
+[22:32:00] ppo 0.53h games 29106 mate rate 0.80 plies 99 entropy 1.06 value loss 0.055 drift 0.299
+[22:34:06] ppo 0.57h games 30980 mate rate 0.80 plies 99 entropy 1.03 value loss 0.039 drift 0.292
+[22:36:12] ppo 0.60h games 32918 mate rate 0.80 plies 99 entropy 1.06 value loss 0.048 drift 0.283
+[22:38:18] ppo 0.64h games 34928 mate rate 0.80 plies 99 entropy 1.04 value loss 0.052 drift 0.287
+[22:40:24] ppo 0.67h games 36916 mate rate 0.80 plies 99 entropy 1.01 value loss 0.046 drift 0.284
+[22:42:30] ppo 0.71h games 38839 mate rate 0.80 plies 99 entropy 1.03 value loss 0.051 drift 0.299
+[22:44:36] ppo 0.74h games 40791 mate rate 0.80 plies 99 entropy 1.03 value loss 0.055 drift 0.293
+[22:46:42] ppo 0.78h games 42743 mate rate 0.80 plies 99 entropy 1.04 value loss 0.042 drift 0.290
+[22:48:48] ppo 0.81h games 44676 mate rate 0.80 plies 99 entropy 1.04 value loss 0.055 drift 0.292
+[22:50:54] ppo 0.85h games 46580 mate rate 0.80 plies 99 entropy 1.04 value loss 0.042 drift 0.309
+[22:53:01] ppo 0.88h games 48484 mate rate 0.81 plies 99 entropy 1.01 value loss 0.042 drift 0.290
+[22:55:07] ppo 0.92h games 50453 mate rate 0.81 plies 99 entropy 0.97 value loss 0.050 drift 0.277
+[22:57:12] ppo 0.95h games 52395 mate rate 0.81 plies 99 entropy 1.02 value loss 0.043 drift 0.302
+[22:59:18] ppo 0.99h games 54299 mate rate 0.81 plies 99 entropy 1.00 value loss 0.046 drift 0.283
+[23:01:06] ppo at 1.0h: scored 0.92 against Stockfish 1320 -> about 1737
+[23:02:53] ppo 1.05h games 56260 mate rate 0.81 plies 99 entropy 1.01 value loss 0.042 drift 0.305
+[23:04:59] ppo 1.08h games 58191 mate rate 0.81 plies 99 entropy 1.01 value loss 0.050 drift 0.317
+[23:07:05] ppo 1.12h games 60100 mate rate 0.81 plies 99 entropy 1.04 value loss 0.049 drift 0.295
+[23:09:11] ppo 1.15h games 62032 mate rate 0.81 plies 99 entropy 1.02 value loss 0.048 drift 0.317
+[23:11:17] ppo 1.19h games 63975 mate rate 0.81 plies 99 entropy 1.01 value loss 0.039 drift 0.287
+[23:13:24] ppo 1.22h games 65885 mate rate 0.81 plies 99 entropy 1.03 value loss 0.037 drift 0.298
+[23:15:30] ppo 1.26h games 67869 mate rate 0.81 plies 99 entropy 1.04 value loss 0.038 drift 0.311
+[23:17:36] ppo 1.29h games 69793 mate rate 0.81 plies 99 entropy 1.06 value loss 0.044 drift 0.309
+[23:19:45] ppo 1.33h games 71736 mate rate 0.81 plies 99 entropy 1.01 value loss 0.043 drift 0.309
+[23:21:52] ppo 1.36h games 73691 mate rate 0.81 plies 99 entropy 1.03 value loss 0.040 drift 0.304
+[23:23:58] ppo 1.40h games 75669 mate rate 0.81 plies 99 entropy 0.98 value loss 0.042 drift 0.307
+[23:26:04] ppo 1.43h games 77672 mate rate 0.81 plies 99 entropy 1.07 value loss 0.048 drift 0.324
+[23:28:11] ppo 1.47h games 79627 mate rate 0.81 plies 99 entropy 1.04 value loss 0.047 drift 0.319
+[23:30:17] ppo 1.50h games 81576 mate rate 0.81 plies 99 entropy 1.01 value loss 0.047 drift 0.337
+[23:32:24] ppo 1.54h games 83596 mate rate 0.81 plies 99 entropy 1.04 value loss 0.056 drift 0.304
+[23:34:30] ppo 1.57h games 85546 mate rate 0.81 plies 99 entropy 1.05 value loss 0.044 drift 0.324
+[23:36:37] ppo 1.61h games 87539 mate rate 0.81 plies 99 entropy 0.98 value loss 0.042 drift 0.328
+[23:38:43] ppo 1.64h games 89501 mate rate 0.81 plies 98 entropy 1.04 value loss 0.049 drift 0.339
+[23:40:49] ppo 1.68h games 91528 mate rate 0.81 plies 98 entropy 1.02 value loss 0.048 drift 0.320
+[23:42:55] ppo 1.71h games 93549 mate rate 0.81 plies 98 entropy 1.02 value loss 0.051 drift 0.300
+[23:45:01] ppo 1.75h games 95582 mate rate 0.81 plies 98 entropy 0.99 value loss 0.049 drift 0.333
+[23:47:07] ppo 1.78h games 97548 mate rate 0.81 plies 98 entropy 1.04 value loss 0.042 drift 0.321
+[23:49:14] ppo 1.82h games 99471 mate rate 0.81 plies 98 entropy 1.05 value loss 0.050 drift 0.311
+[23:51:20] ppo 1.85h games 101463 mate rate 0.81 plies 98 entropy 1.00 value loss 0.048 drift 0.325
+[23:53:26] ppo 1.89h games 103484 mate rate 0.81 plies 98 entropy 1.07 value loss 0.042 drift 0.319
+[23:55:32] ppo 1.93h games 105441 mate rate 0.81 plies 98 entropy 0.98 value loss 0.047 drift 0.314
+[23:57:39] ppo 1.96h games 107427 mate rate 0.81 plies 98 entropy 1.03 value loss 0.045 drift 0.340
+[23:59:45] ppo 2.00h games 109353 mate rate 0.81 plies 98 entropy 1.07 value loss 0.036 drift 0.338
+[00:02:07] ppo at 2.0h: scored 0.88 against Stockfish 1320 -> about 1658
+[00:03:16] ppo 2.05h games 111326 mate rate 0.81 plies 98 entropy 1.02 value loss 0.044 drift 0.336
+[00:05:22] ppo 2.09h games 113306 mate rate 0.81 plies 98 entropy 1.06 value loss 0.049 drift 0.311
+[00:07:28] ppo 2.12h games 115283 mate rate 0.81 plies 98 entropy 1.06 value loss 0.041 drift 0.319
+[00:09:35] ppo 2.16h games 117218 mate rate 0.81 plies 98 entropy 1.02 value loss 0.039 drift 0.319
+[00:11:41] ppo 2.19h games 119112 mate rate 0.81 plies 98 entropy 1.04 value loss 0.045 drift 0.336
+[00:13:48] ppo 2.23h games 121000 mate rate 0.81 plies 98 entropy 1.02 value loss 0.034 drift 0.345
+[00:15:54] ppo 2.26h games 122975 mate rate 0.81 plies 98 entropy 1.04 value loss 0.047 drift 0.318
+[00:18:00] ppo 2.30h games 124930 mate rate 0.81 plies 98 entropy 1.02 value loss 0.049 drift 0.337
+[00:20:06] ppo 2.33h games 126949 mate rate 0.81 plies 98 entropy 1.05 value loss 0.056 drift 0.329
+[00:22:13] ppo 2.37h games 128875 mate rate 0.81 plies 98 entropy 1.00 value loss 0.049 drift 0.331
+[00:24:20] ppo 2.41h games 130808 mate rate 0.82 plies 98 entropy 1.03 value loss 0.041 drift 0.334
+[00:26:27] ppo 2.44h games 132751 mate rate 0.82 plies 98 entropy 1.02 value loss 0.043 drift 0.332
+[00:28:33] ppo 2.48h games 134701 mate rate 0.82 plies 98 entropy 1.04 value loss 0.045 drift 0.322
+[00:30:39] ppo 2.51h games 136648 mate rate 0.82 plies 98 entropy 0.99 value loss 0.050 drift 0.366
+[00:32:46] ppo 2.55h games 138614 mate rate 0.82 plies 98 entropy 1.01 value loss 0.044 drift 0.352
+[00:34:52] ppo 2.58h games 140626 mate rate 0.82 plies 98 entropy 1.00 value loss 0.045 drift 0.349
+[00:36:58] ppo 2.62h games 142605 mate rate 0.82 plies 98 entropy 1.01 value loss 0.048 drift 0.352
+[00:39:05] ppo 2.65h games 144616 mate rate 0.82 plies 98 entropy 1.03 value loss 0.043 drift 0.346
+[00:41:13] ppo 2.69h games 146568 mate rate 0.82 plies 98 entropy 1.02 value loss 0.045 drift 0.323
+[note] PPO stopped early by request; experiment reduced to 40 games per matchup, 20-game check skipped
+[00:42:54] stage pretrain: already done
+[00:42:54] stage measure_pretrained: already done
+[00:42:54] stage ppo: already done
+[00:42:54] stage measure_ppo: starting
+[00:43:39] stage pretrain: already done
+[00:43:39] stage measure_pretrained: already done
+[00:43:39] stage ppo: already done
+[00:43:39] stage measure_ppo: starting
+[00:55:52] after PPO: scored 0.90 against Stockfish 1320 -> about 1702
+[00:55:52] after PPO: scored 0.56 against Stockfish 1600 -> about 1644
+[00:55:52] after PPO: scored 0.26 against Stockfish 1900 -> about 1721
+[00:55:52] stage measure_ppo: finished, cooling down
+[00:59:52] before PPO about 1491, after PPO about 1689; champion is ppo.pt
+[00:59:52] stage fit: starting
+[01:07:46] stage fit: finished, cooling down
+[01:11:46] stage check: already done
+[01:11:46] stage full: starting
+[02:14:29] stage full: finished, cooling down
+[02:18:29] ALL STAGES FINISHED
+[12:55:00] ppo 0.00h games 143867 mate rate 1.00 plies 42 entropy 1.11 value loss 0.033 drift 0.336
+[12:57:39] ppo 0.05h games 145818 mate rate 0.84 plies 96 entropy 1.02 value loss 0.042 drift 0.327
+[13:00:16] ppo 0.09h games 147810 mate rate 0.83 plies 96 entropy 1.04 value loss 0.049 drift 0.330
+[13:02:53] ppo 0.13h games 149780 mate rate 0.83 plies 96 entropy 1.02 value loss 0.043 drift 0.350
+[13:05:31] ppo 0.18h games 151715 mate rate 0.83 plies 97 entropy 1.02 value loss 0.037 drift 0.360
+[13:08:09] ppo 0.22h games 153655 mate rate 0.83 plies 97 entropy 1.08 value loss 0.043 drift 0.357
+[13:10:46] ppo 0.27h games 155612 mate rate 0.83 plies 97 entropy 1.05 value loss 0.047 drift 0.367
+[13:13:23] ppo 0.31h games 157576 mate rate 0.83 plies 97 entropy 1.02 value loss 0.043 drift 0.335
+[13:16:01] ppo 0.35h games 159491 mate rate 0.83 plies 98 entropy 1.01 value loss 0.045 drift 0.361
+[13:18:38] ppo 0.40h games 161468 mate rate 0.83 plies 98 entropy 1.01 value loss 0.043 drift 0.353
+[13:20:05] extra training block 1/5 done, cooling down
+[13:25:13] ppo 0.00h games 162467 mate rate 0.93 plies 39 entropy 1.14 value loss 0.034 drift 0.344
+[13:27:51] ppo 0.05h games 164411 mate rate 0.83 plies 96 entropy 1.01 value loss 0.056 drift 0.354
+[13:30:30] ppo 0.09h games 166331 mate rate 0.83 plies 98 entropy 1.02 value loss 0.047 drift 0.379
+[13:33:09] ppo 0.13h games 168303 mate rate 0.83 plies 98 entropy 1.01 value loss 0.044 drift 0.354
+[13:35:48] ppo 0.18h games 170297 mate rate 0.83 plies 97 entropy 0.99 value loss 0.050 drift 0.345
+[13:38:27] ppo 0.22h games 172263 mate rate 0.83 plies 97 entropy 1.00 value loss 0.041 drift 0.351
+[13:41:06] ppo 0.27h games 174323 mate rate 0.84 plies 97 entropy 1.03 value loss 0.052 drift 0.347
+[13:43:44] ppo 0.31h games 176294 mate rate 0.83 plies 97 entropy 1.00 value loss 0.049 drift 0.332
+[13:46:23] ppo 0.36h games 178263 mate rate 0.83 plies 97 entropy 1.02 value loss 0.046 drift 0.328
+[13:49:03] ppo 0.40h games 180256 mate rate 0.83 plies 97 entropy 1.00 value loss 0.045 drift 0.368
+[13:50:14] extra training block 2/5 done, cooling down
+[13:55:22] ppo 0.00h games 181088 mate rate 1.00 plies 41 entropy 1.13 value loss 0.039 drift 0.347
+[13:58:00] ppo 0.05h games 183062 mate rate 0.85 plies 93 entropy 0.99 value loss 0.043 drift 0.360
+[14:00:39] ppo 0.09h games 185019 mate rate 0.83 plies 96 entropy 1.05 value loss 0.050 drift 0.327
+[14:03:19] ppo 0.13h games 186941 mate rate 0.83 plies 97 entropy 1.01 value loss 0.036 drift 0.337
+[14:05:57] ppo 0.18h games 188870 mate rate 0.82 plies 98 entropy 1.04 value loss 0.050 drift 0.365
+[14:08:37] ppo 0.22h games 190805 mate rate 0.83 plies 98 entropy 1.03 value loss 0.039 drift 0.358
+[14:11:17] ppo 0.27h games 192739 mate rate 0.83 plies 98 entropy 1.04 value loss 0.042 drift 0.354
+[14:13:56] ppo 0.31h games 194704 mate rate 0.83 plies 98 entropy 0.98 value loss 0.045 drift 0.375
+[14:16:35] ppo 0.36h games 196670 mate rate 0.83 plies 98 entropy 1.03 value loss 0.038 drift 0.353
+[14:19:15] ppo 0.40h games 198656 mate rate 0.83 plies 98 entropy 1.03 value loss 0.041 drift 0.362
+[14:20:26] extra training block 3/5 done, cooling down
+[14:25:34] ppo 0.00h games 199516 mate rate 0.93 plies 43 entropy 1.14 value loss 0.038 drift 0.353
+[14:28:11] ppo 0.05h games 201486 mate rate 0.84 plies 94 entropy 1.04 value loss 0.045 drift 0.351
+[14:30:49] ppo 0.09h games 203451 mate rate 0.83 plies 96 entropy 1.02 value loss 0.048 drift 0.367
+[14:33:26] ppo 0.13h games 205380 mate rate 0.83 plies 97 entropy 1.01 value loss 0.045 drift 0.361
+[14:36:04] ppo 0.18h games 207329 mate rate 0.83 plies 97 entropy 1.03 value loss 0.046 drift 0.344
+[14:38:41] ppo 0.22h games 209271 mate rate 0.83 plies 98 entropy 1.04 value loss 0.047 drift 0.363
+[14:41:19] ppo 0.26h games 211206 mate rate 0.83 plies 98 entropy 1.04 value loss 0.042 drift 0.383
+[14:43:56] ppo 0.31h games 213208 mate rate 0.83 plies 98 entropy 1.05 value loss 0.051 drift 0.369
+[14:46:34] ppo 0.35h games 215113 mate rate 0.83 plies 98 entropy 0.99 value loss 0.042 drift 0.379
+[14:49:11] ppo 0.40h games 217030 mate rate 0.83 plies 98 entropy 1.02 value loss 0.044 drift 0.358
+[14:50:38] extra training block 4/5 done, cooling down
+[14:55:46] ppo 0.00h games 218033 mate rate 1.00 plies 41 entropy 1.09 value loss 0.037 drift 0.334
+[14:58:25] ppo 0.05h games 219998 mate rate 0.83 plies 95 entropy 1.00 value loss 0.048 drift 0.340
+[15:01:03] ppo 0.09h games 221940 mate rate 0.84 plies 97 entropy 1.04 value loss 0.038 drift 0.369
+[15:03:42] ppo 0.13h games 223899 mate rate 0.83 plies 97 entropy 1.03 value loss 0.052 drift 0.356
+[15:06:21] ppo 0.18h games 225813 mate rate 0.83 plies 98 entropy 1.02 value loss 0.048 drift 0.387
+[15:09:00] ppo 0.22h games 227758 mate rate 0.83 plies 98 entropy 1.03 value loss 0.040 drift 0.372
+[15:11:39] ppo 0.27h games 229689 mate rate 0.83 plies 98 entropy 1.00 value loss 0.042 drift 0.354
+[15:14:18] ppo 0.31h games 231639 mate rate 0.83 plies 98 entropy 1.06 value loss 0.042 drift 0.354
+[15:16:58] ppo 0.36h games 233564 mate rate 0.83 plies 98 entropy 1.04 value loss 0.044 drift 0.356
+[15:19:37] ppo 0.40h games 235500 mate rate 0.83 plies 98 entropy 1.00 value loss 0.048 drift 0.339
+[15:20:48] extra training block 5/5 done, cooling down
+[15:37:50] after extra PPO: scored 0.96 against Stockfish 1320 -> about 1884
+[15:37:50] after extra PPO: scored 0.44 against Stockfish 1600 -> about 1556
+[15:37:50] after extra PPO: scored 0.20 against Stockfish 1900 -> about 1659
+[15:37:50] EXTRA TRAINING FINISHED

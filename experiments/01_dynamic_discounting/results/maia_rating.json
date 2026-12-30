@@ -1,0 +1,20 @@
+{
+  "stockfish clues (current)": {
+    "held_out_mae": 183.74193975098723,
+    "baseline_mae": 222.4659107142857,
+    "held_out_r": 0.5523919608961674,
+    "players_held_out": 1200
+  },
+  "maia only": {
+    "held_out_mae": 154.8809772132943,
+    "baseline_mae": 222.4659107142857,
+    "held_out_r": 0.7009438928799915,
+    "players_held_out": 1200
+  },
+  "both": {
+    "held_out_mae": 148.53845342790189,
+    "baseline_mae": 222.4659107142857,
+    "held_out_r": 0.7286174004359971,
+    "players_held_out": 1200
+  }
+}

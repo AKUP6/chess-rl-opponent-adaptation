@@ -1,0 +1,14 @@
+3000 unseen games, per band {800: 1, 1000: 194, 1200: 651, 1400: 652, 1600: 652, 1800: 652, 2000: 198}
+  250/3000 games
+  500/3000 games
+  750/3000 games
+  1000/3000 games
+  1250/3000 games
+  1500/3000 games
+  1750/3000 games
+  2000/3000 games
+  2250/3000 games
+  2500/3000 games
+  2750/3000 games
+  3000/3000 games
+{'held_out_mae': 182.8617565042334, 'baseline_mae': 222.4659107142857, 'held_out_r': 0.5566623435630715, 'players_fitted': 4200, 'players_held_out': 1200}

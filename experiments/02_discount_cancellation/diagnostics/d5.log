@@ -1,0 +1,14 @@
+pretrained target H=40: mse by input H {40: 0.221, 100: 0.225, 200: 0.233, 400: 0.251} | mean|V| 0.276 vs mean|target| 0.459
+pretrained target H=100: mse by input H {40: 0.417, 100: 0.417, 200: 0.42, 400: 0.429} | mean|V| 0.294 vs mean|target| 0.692
+pretrained target H=200: mse by input H {40: 0.562, 100: 0.56, 200: 0.56, 400: 0.565} | mean|V| 0.322 vs mean|target| 0.810
+pretrained target H=400: mse by input H {40: 0.665, 100: 0.663, 200: 0.661, 400: 0.664} | mean|V| 0.365 vs mean|target| 0.880
+pretrained plies left 0-20 (n=880): mean V*z by H {40: 0.284, 100: 0.3, 200: 0.326, 400: 0.358} | ideal {40: 0.75, 100: 0.88, 200: 0.93, 400: 0.95}
+pretrained plies left 20-60 (n=1629): mean V*z by H {40: 0.104, 100: 0.112, 200: 0.124, 400: 0.14} | ideal {40: 0.4, 100: 0.68, 200: 0.81, 400: 0.89}
+pretrained plies left 60-400 (n=491): mean V*z by H {40: 0.044, 100: 0.047, 200: 0.052, 400: 0.063} | ideal {40: 0.13, 100: 0.41, 200: 0.6, 400: 0.73}
+champion target H=40: mse by input H {40: 0.203, 100: 0.201, 200: 0.201, 400: 0.207} | mean|V| 0.153 vs mean|target| 0.459
+champion target H=100: mse by input H {40: 0.421, 100: 0.415, 200: 0.408, 400: 0.405} | mean|V| 0.170 vs mean|target| 0.692
+champion target H=200: mse by input H {40: 0.575, 100: 0.568, 200: 0.558, 400: 0.55} | mean|V| 0.201 vs mean|target| 0.810
+champion target H=400: mse by input H {40: 0.685, 100: 0.676, 200: 0.664, 400: 0.654} | mean|V| 0.249 vs mean|target| 0.880
+champion plies left 0-20 (n=880): mean V*z by H {40: 0.197, 100: 0.216, 200: 0.248, 400: 0.29} | ideal {40: 0.75, 100: 0.88, 200: 0.93, 400: 0.95}
+champion plies left 20-60 (n=1629): mean V*z by H {40: 0.061, 100: 0.069, 200: 0.082, 400: 0.101} | ideal {40: 0.4, 100: 0.68, 200: 0.81, 400: 0.89}
+champion plies left 60-400 (n=491): mean V*z by H {40: 0.021, 100: 0.023, 200: 0.029, 400: 0.037} | ideal {40: 0.13, 100: 0.41, 200: 0.6, 400: 0.73}

@@ -1,0 +1,6 @@
+# Optional second environment (.venv-maia) for Maia-2, which needs torch < 2.9.
+maia2==0.11.0
+torch==2.8.0
+chess==1.11.2
+numpy==2.6.0
+certifi==2026.11.20

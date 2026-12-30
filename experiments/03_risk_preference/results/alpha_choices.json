@@ -1,0 +1,11 @@
+{
+ "positions_that_differ": 160,
+ "captures_share": {
+  "averse": 0.13125,
+  "seeking": 0.08125
+ },
+ "checks_share": {
+  "averse": 0.04375,
+  "seeking": 0.0375
+ }
+}

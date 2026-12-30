@@ -1,0 +1,6 @@
+round 1 done, 380 games
+round 2 done, 760 games
+round 3 done, 1140 games
+round 4 done, 1520 games
+round 5 done, 1900 games
+DUEL STOPPED AT TIME LIMIT

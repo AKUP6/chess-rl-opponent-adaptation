@@ -1,0 +1,31 @@
+  25/300 positions
+  50/300 positions
+  75/300 positions
+  100/300 positions
+  125/300 positions
+  150/300 positions
+  175/300 positions
+  200/300 positions
+  225/300 positions
+  250/300 positions
+  275/300 positions
+  300/300 positions
+{
+  "positions": 300,
+  "move_changes": 0.15,
+  "from_h_input_alone": 0.15,
+  "from_discount_alone": 0.006666666666666667,
+  "change_by_horizon_vs_40": {
+    "10": 0.03,
+    "40": 0.0,
+    "100": 0.02666666666666667,
+    "220": 0.10333333333333333,
+    "400": 0.15
+  },
+  "captures_when_they_differ": {
+    "hasty": 0.2,
+    "patient": 0.17777777777777778
+  },
+  "changes_when_winning_or_losing": 0.21052631578947367,
+  "changes_when_balanced": 0.14590747330960854
+}

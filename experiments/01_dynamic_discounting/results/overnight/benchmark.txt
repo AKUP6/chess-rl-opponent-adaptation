@@ -1,0 +1,28 @@
+control: Stockfish 1689
+level 1200: random move 3% of the time
+level 1000: random move 6% of the time
+level 800: random move 15% of the time
+level 600: random move 34% of the time
+level 400: random move 44% of the time
+level 200: random move 60% of the time
+{'player': 'model', 'level': 200, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 18.6, 'moves_to_win_95': 2.9772447877720416}
+{'player': 'control', 'level': 200, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 23.4, 'moves_to_win_95': 3.689910453912769}
+{'player': 'model', 'level': 400, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 21.15, 'moves_to_win_95': 2.717623226276961}
+{'player': 'control', 'level': 400, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 31.05, 'moves_to_win_95': 4.192835468171617}
+{'player': 'model', 'level': 600, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 23.95, 'moves_to_win_95': 2.545519035068238}
+{'player': 'control', 'level': 600, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 35.25, 'moves_to_win_95': 4.954116948240332}
+{'player': 'model', 'level': 800, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 28.05, 'moves_to_win_95': 5.920222950993796}
+{'player': 'control', 'level': 800, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 36.5, 'moves_to_win_95': 4.928799576282027}
+{'player': 'model', 'level': 1000, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 32.9, 'moves_to_win_95': 5.789731672720702}
+{'player': 'control', 'level': 1000, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 44.5, 'moves_to_win_95': 7.544961651048299}
+{'player': 'model', 'level': 1200, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 33.2, 'moves_to_win_95': 5.7874612923566335}
+{'player': 'control', 'level': 1200, 'games': 20, 'score': 1.0, 'low': 0.8388698745050667, 'high': 1.0, 'wins': 20, 'draws': 0, 'losses': 0, 'moves_to_win': 45.45, 'moves_to_win_95': 5.882535418284229}
+{'player': 'model', 'level': 1400, 'games': 20, 'score': 0.725, 'low': 0.505880494175146, 'high': 0.871610949352134, 'wins': 13, 'draws': 3, 'losses': 4, 'moves_to_win': 42.46153846153846, 'moves_to_win_95': 8.349902549361067}
+{'player': 'control', 'level': 1400, 'games': 20, 'score': 0.6, 'low': 0.3865779423152061, 'high': 0.7811960325858074, 'wins': 12, 'draws': 0, 'losses': 8, 'moves_to_win': 40.833333333333336, 'moves_to_win_95': 7.78349587786928}
+{'player': 'model', 'level': 1600, 'games': 20, 'score': 0.25, 'low': 0.11186005278940309, 'high': 0.4687050099580636, 'wins': 4, 'draws': 2, 'losses': 14, 'moves_to_win': 47.0, 'moves_to_win_95': 12.57560601588117}
+{'player': 'control', 'level': 1600, 'games': 20, 'score': 0.475, 'low': 0.27853373483665333, 'high': 0.6795227714380933, 'wins': 9, 'draws': 1, 'losses': 10, 'moves_to_win': 67.0, 'moves_to_win_95': 15.495160534825057}
+{'player': 'model', 'level': 1800, 'games': 20, 'score': 0.375, 'low': 0.1997684330147064, 'high': 0.5905140983590269, 'wins': 6, 'draws': 3, 'losses': 11, 'moves_to_win': 49.333333333333336, 'moves_to_win_95': 10.330107023216707}
+{'player': 'control', 'level': 1800, 'games': 20, 'score': 0.45, 'low': 0.25819502085709295, 'high': 0.6579179916924003, 'wins': 9, 'draws': 0, 'losses': 11, 'moves_to_win': 59.333333333333336, 'moves_to_win_95': 8.120804557841954}
+{'player': 'model', 'level': 2000, 'games': 20, 'score': 0.05, 'low': 0.008881219432873136, 'high': 0.23613589351256675, 'wins': 0, 'draws': 2, 'losses': 18, 'moves_to_win': None, 'moves_to_win_95': None}
+{'player': 'control', 'level': 2000, 'games': 20, 'score': 0.475, 'low': 0.27853373483665333, 'high': 0.6795227714380933, 'wins': 8, 'draws': 3, 'losses': 9, 'moves_to_win': 79.625, 'moves_to_win_95': 7.191371565980999}
+BENCHMARK FINISHED

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RL Chess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="board-area">
+    <div id="board" aria-label="Chessboard"></div>
+  </main>
+
+  <aside aria-label="Dashboard">
+    <section class="card">
+      <div class="card-head"><h2>Game <span id="gameNumber"></span></h2><span id="trained" class="muted"></span></div>
+      <p id="status" role="status"></p>
+      <div class="buttons">
+        <button class="btn" data-color="white">Play white</button>
+        <button class="btn" data-color="black">Play black</button>
+        <button class="btn" data-color="none">Watch bot vs bot</button>
+      </div>
+      <label class="muted">Promote to
+        <select id="promo">
+          <option value="q">Queen</option><option value="r">Rook</option>
+          <option value="b">Bishop</option><option value="n">Knight</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Elo this game</h2><button class="btn primary" id="rate">Rate this game</button></div>
+      <div class="scores">
+        <div class="score"><span id="whiteName" class="muted">White</span><strong id="whiteElo">–</strong></div>
+        <div class="score"><span id="blackName" class="muted">Black</span><strong id="blackElo">–</strong></div>
+      </div>
+      <p id="rating" class="muted" role="status"></p>
+    </section>
+
+    <section class="card grow">
+      <div class="card-head"><h2>Moves</h2><span id="source" class="muted"></span></div>
+      <div id="moves" class="fill">
+        <table>
+          <thead><tr><th>#</th><th>White</th><th>Black</th></tr></thead>
+          <tbody id="moveRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card grow">
+      <div class="card-head"><h2>Training</h2><span id="latestElo" class="muted"></span></div>
+      <div class="buttons">
+        <label class="muted">Games <input id="games" type="number" min="1" max="100000" value="500"></label>
+        <button class="btn primary" id="train">Train</button>
+        <button class="btn danger" id="stop" disabled>Stop</button>
+      </div>
+      <p id="trainStatus" class="muted" role="status"></p>
+      <h3>Bot Elo, last 100 rated games</h3>
+      <svg id="chart" role="img" aria-label="Estimated bot Elo over training"></svg>
+      <table><thead><tr><th>Training game</th><th>Elo</th></tr></thead><tbody id="ratings"></tbody></table>
+      <p id="eloNote" class="muted"></p>
+    </section>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

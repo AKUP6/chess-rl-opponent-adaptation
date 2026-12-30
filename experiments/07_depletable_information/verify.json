@@ -1,0 +1,60 @@
+{
+ "exact": {
+  "stop_then_act": {
+   "flagged": 1,
+   "rechecked": 1,
+   "confirmed": 0,
+   "largest_margin": 0.0
+  },
+  "probe_before_exploit": {
+   "flagged": 347,
+   "rechecked": 60,
+   "confirmed": 60,
+   "largest_margin": 0.04695551757812533
+  },
+  "less_informative": {
+   "flagged": 1222,
+   "rechecked": 60,
+   "confirmed": 58,
+   "largest_margin": 0.1501420372703124
+  },
+  "switch_type": {
+   "flagged": 2,
+   "rechecked": 2,
+   "confirmed": 2,
+   "largest_margin": 0.02441287499999989
+  }
+ },
+ "ablations": {
+  "as specified": {
+   "probe_before_exploit": 0.2508950617283951,
+   "less_informative": 0.3751851851851852,
+   "switch_type": 0.008981481481481483
+  },
+  "subtle patches as much as aggressive": {
+   "probe_before_exploit": 0.14805555555555555,
+   "less_informative": 0.34858024691358025,
+   "switch_type": 0.006450617283950617
+  },
+  "probes never patch": {
+   "probe_before_exploit": 0.5432407407407407,
+   "less_informative": 0.3853086419753087,
+   "switch_type": 0.052438271604938275
+  },
+  "both probes cost the same": {
+   "probe_before_exploit": 0.6575925925925926,
+   "less_informative": 0.12873456790123455,
+   "switch_type": 0.4219753086419753
+  },
+  "same cost and same patching": {
+   "probe_before_exploit": 0.6601234567901234,
+   "less_informative": 0.0,
+   "switch_type": 0.29314814814814816
+  },
+  "nothing is ever patched": {
+   "probe_before_exploit": 0.0,
+   "less_informative": 0.005277777777777778,
+   "switch_type": 0.0
+  }
+ }
+}

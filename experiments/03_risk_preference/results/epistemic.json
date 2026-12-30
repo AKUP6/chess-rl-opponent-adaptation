@@ -1,0 +1,32 @@
+{
+ "moves": 338,
+ "value": {
+  "depth8_vs_depth12_r": 0.9839225771116592,
+  "mean_abs_change": 0.02408553033110706,
+  "sd": 0.21037963740300744
+ },
+ "vulnerability": {
+  "depth8_vs_depth12_r": 0.9074321024063774,
+  "mean_abs_change": 0.02884511415137301,
+  "sd": 0.1067944365410656
+ },
+ "volatility": {
+  "depth8_vs_depth12_r": 0.9740951301539835,
+  "mean_abs_change": 0.011506920136953033,
+  "sd": 0.07759230096696743
+ },
+ "edge": {
+  "depth8_vs_depth12_r": 0.8959436176354636,
+  "mean_abs_change": 0.023317554632435615,
+  "sd": 0.08456742616055624
+ },
+ "variance": {
+  "depth8_vs_depth12_r": 0.7479286790389825,
+  "mean_abs_change": 0.03280733727810651,
+  "sd": 0.08114328765994397
+ },
+ "champion": {
+  "mean_abs_error_against_depth12": 0.18350127919448114,
+  "correlation_of_error_with_vulnerability": 0.055229321423244
+ }
+}

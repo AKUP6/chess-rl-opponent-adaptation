@@ -1,0 +1,52 @@
+Downloading or validating the model for rapid games.
+Model for rapid games loaded to mps.
+  100/3000 games, 11s
+  200/3000 games, 25s
+  300/3000 games, 39s
+  400/3000 games, 52s
+  500/3000 games, 66s
+  600/3000 games, 80s
+  700/3000 games, 94s
+  800/3000 games, 107s
+  900/3000 games, 121s
+  1000/3000 games, 136s
+  1100/3000 games, 149s
+  1200/3000 games, 162s
+  1300/3000 games, 176s
+  1400/3000 games, 190s
+  1500/3000 games, 203s
+  1600/3000 games, 216s
+  1700/3000 games, 230s
+  1800/3000 games, 243s
+  1900/3000 games, 257s
+  2000/3000 games, 270s
+  2100/3000 games, 284s
+  2200/3000 games, 298s
+  2300/3000 games, 312s
+  2400/3000 games, 326s
+  2500/3000 games, 340s
+  2600/3000 games, 354s
+  2700/3000 games, 368s
+  2800/3000 games, 381s
+  2900/3000 games, 395s
+  3000/3000 games, 409s
+{
+  "stockfish clues (current)": {
+    "held_out_mae": 183.74193975098723,
+    "baseline_mae": 222.4659107142857,
+    "held_out_r": 0.5523919608961674,
+    "players_held_out": 1200
+  },
+  "maia only": {
+    "held_out_mae": 154.8809772132943,
+    "baseline_mae": 222.4659107142857,
+    "held_out_r": 0.7009438928799915,
+    "players_held_out": 1200
+  },
+  "both": {
+    "held_out_mae": 148.53845342790189,
+    "baseline_mae": 222.4659107142857,
+    "held_out_r": 0.7286174004359971,
+    "players_held_out": 1200
+  }
+}
